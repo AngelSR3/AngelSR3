@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/EPSLytQ.png" alt="">
+<img src="https://imgur.com/aFAVaQj" alt="">
 
 ## Hi 🧑🏻‍💻, I'm Angel Simanca
 A passionate Backend developer from Colombia
